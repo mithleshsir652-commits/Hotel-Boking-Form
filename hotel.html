@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Booking Form</title>
+  <link rel="stylesheet" href="hotel.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h1>Hotel Booking</h1>
+    <p class="subtitle">Experience something new every moment</p>
+    <form id="bookingForm">
+      <label>Full Name</label>
+      <div class="name-fields">
+        <input type="text" placeholder="First Name" required />
+        <input type="text" placeholder="Last Name" required />
+      </div>
+
+      <label>Email</label>
+      <input type="email" placeholder="example@example.com" required />
+
+      <label>Room Type</label>
+      <select required>
+        <option value="">Please Select</option>
+        <option value="single">Single</option>
+        <option value="double">Double</option>
+        <option value="suite">Suite</option>
+      </select>
+
+      <label>Number of Guests</label>
+      <input type="number" min="1" placeholder="e.g., 2" required />
+
+      <label>Arrival Date & Time</label>
+      <input type="datetime-local" required />
+
+      <label>Departure Date</label>
+      <input type="date" required />
+
+      <button type="submit">Book Now</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
